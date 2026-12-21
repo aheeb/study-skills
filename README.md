@@ -22,7 +22,7 @@ mein-modul/
     └── ...
 ```
 
-Eine fertige Vorlage liegt unter [`templates/lernstand.md`](templates/lernstand.md). Beide Skills lesen diese Datei am Start, richten ihre Tiefe an Prüfungsform und Hilfsmitteln aus und aktualisieren den Stand am Ende der Session.
+Eine fertige Vorlage liegt unter [`templates/lernstand.md`](templates/lernstand.md). Der Skill `repetieren` liest diese Datei am Start, richtet seine Tiefe an Prüfungsform und Hilfsmitteln aus und aktualisiert den Stand am Ende der Session.
 
 ## Installation
 
@@ -49,6 +49,7 @@ Den Coding-Agent im jeweiligen Modulordner starten und direkt loslegen:
 - Übung: `Wir lösen SW04/uebung.pdf im learn-Modus. Gib mir erst Hinweise statt fertige Lösungen.`
 - Repetition: `Repetiere SW01 bis SW03 mit mir.`
 
-## Lizenz
+## Lizenz und Herkunft
 
-MIT, siehe [`LICENSE`](LICENSE).
+- `skills/repetieren/SKILL.md` und `templates/lernstand.md`: MIT, siehe [`LICENSE`](LICENSE).
+- `skills/learn/SKILL.md`: basiert auf Claudes Learning-Mode-Skill, ergänzt um den Abschnitt zu expliziten Lernzielen (`Learning objectives as the finish line`).
